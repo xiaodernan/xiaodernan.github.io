@@ -1,6 +1,6 @@
 ## SpecProof · 最新一次 ship
 
-**2026-11-25 · 1b512f01**
+**2026-11-29 · 14ba39d1**
 - 分支: `master`
 - ledger: `#2101 让 io 页面的「直接体验」入口真的跟着 master 更新`
 - 世界书: `docs/world/SPECROOF_WORLD.md`（504.1 KB）
