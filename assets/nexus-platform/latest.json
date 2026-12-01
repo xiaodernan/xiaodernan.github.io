@@ -1,10 +1,10 @@
 {
   "schema_version": "nexus-platform.latest.v1",
-  "generated_at": "2026-11-25T03:59:55Z",
+  "generated_at": "2026-12-01T03:44:14.362520Z",
   "branch": "master",
-  "head": "f51648d",
-  "total_commits": 1890,
-  "pushed_at": "2026-11-25T03:59:55Z",
+  "head": "04b08ef",
+  "total_commits": 1891,
+  "pushed_at": "2026-11-25T04:00:43Z",
   "milestone": "D1618",
   "milestone_full": "Layer S continues: 194 Hong Kong chapters in three arms, atlas lockstep 194/194/194 with a derived fence. Four curated arcs are walkable from any of their chapters — the ticket arc (179-183), the crossing arc (64-67), the eleven-stop timetable arc (184-194) and the dawn arc (33, 8, 20, 6, 51, 192), all browser-verified in both locales. A measured world census states the real size; the seven-layer census derives 17/20/18/21/10/10/10 from the 106 curated clock chips; the hub has a continuation rail past the 106-chapter clock, the stamp tracker collects all 194 chapters, the newest cards carry teaching tooltips, and the owner identity record is gated. Production-limit siege: 2,702 stuffing requests ALL 429 at p50=25 ms, zero 5xx; production read plane 512/512 at 64-way concurrency. Spring Cloud edge, 12 StateGraph lanes, admin behavior analytics (password 123) with a real funnel, embedded in-app handbook, contract-enforced English arm. D1577 removed the Clash Verge dependency; outbound egress is direct. The gpt-6.2-sol API is closed by directive. verify_all NO OFFENDER, 1051 web + 38k AI green.",
   "headline": "194 Hong Kong chapters in three arms · atlas lockstep 194/194/194 · four curated arcs browser-clean in both locales · measured world + seven-layer census · stamp tracker 194/194 · identity lock · production 512/512 at 64-way concurrency · Spring Cloud + 12 StateGraph lanes · Clash-free egress · 1051 web + 38k AI green.",
@@ -28,6 +28,5 @@
     "D1577／1578：移除 Clash Verge 依賴——出站直連，代理僅為顯式可選項。",
     "D1541：生產級攻城——2,702 發撞庫全數 429（p50=25ms）、零 5xx。"
   ],
-  "privacy_note": "All consumer fixtures are synthetic (demo flags); no real merchant, stall or operator is represented. /insights replay is deterministic synthetic inference, not stored user data. All REAL-HK figures are public sources with URLs inline on the handbook page.",
-  "as_of": "2026-11-25"
+  "privacy_note": "All consumer fixtures are synthetic (demo flags); no real merchant, stall or operator is represented. /insights replay is deterministic synthetic inference, not stored user data. All REAL-HK figures are public sources with URLs inline on the handbook page."
 }
