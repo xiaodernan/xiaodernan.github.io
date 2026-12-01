@@ -1,9 +1,9 @@
 {
   "schema_version": "career-os.latest.v1",
-  "generated_at": "2026-11-25T00:15:22.402815Z",
+  "generated_at": "2026-12-01T04:00:47.780293Z",
   "branch": "main",
-  "head": "5d5f195",
-  "total_commits": 1,
+  "head": "9b79c7d",
+  "total_commits": 1936,
   "milestone": "Epic 458",
   "milestone_full": "the ledger of done epics (through 611 items), closed at Epic 458 — Fault-tolerance gate: two dependency failures at once (Block XI) (2026-11-25)",
   "pushed_at": "2026-11-25",
