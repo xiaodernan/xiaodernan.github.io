@@ -1,12 +1,17 @@
 {
   "schema_version": "crossrealm.latest.v1",
-  "generated_at": "2026-12-21T21:22:46.276Z",
+  "generated_at": "2026-12-28T23:07:00.533Z",
   "branch": "main",
-  "head": "c51f7a94",
-  "total_commits": 2561,
-  "pushed_at": "2026-12-21T21:13:04Z",
+  "head": "aedfe4ee",
+  "total_commits": 2562,
+  "pushed_at": "2026-12-28T22:49:57Z",
   "first_commit_at": "2026-09-23",
   "recent_commits": [
+    {
+      "short": "aedfe4e",
+      "at": "2026-12-28T22:49:57Z",
+      "subject": "chore(latest): refresh the showcase fact pack from main"
+    },
     {
       "short": "c51f7a9",
       "at": "2026-12-21T21:13:04Z",
@@ -26,11 +31,6 @@
       "short": "45ec798",
       "at": "2026-12-01T02:50:27Z",
       "subject": "chore(latest): refresh the showcase fact pack from main"
-    },
-    {
-      "short": "0a22b55",
-      "at": "2026-11-25T13:05:05+08:00",
-      "subject": "chore(latest): fact pack head=adbb6bd (tests 520)"
     }
   ],
   "tracked_files": 2006,
